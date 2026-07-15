@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v python)",
+      "Bash(command -v py)",
+      "Bash(command -v node)",
+      "Bash(command -v npx)",
+      "Bash(python -m http.server 8123)",
+      "Bash(python -)",
+      "Bash(python -m pip install --quiet pillow)",
+      "Bash(python -c \"import PIL; print\\('pillow ok'\\)\")",
+      "Bash(python -m pip install --quiet websocket-client requests)",
+      "Bash(python -c \"import websocket, requests; print\\('ok'\\)\")",
+      "Bash(python \"/c/Users/15-DY1~1/AppData/Local/Temp/claude/C--Users-15-dy1013la-OneDrive-Escritorio-nuevo-proyecti-de-programacion-2026-invitaciones-web-xv/348cbd97-94fb-4edf-9273-02ef3697e146/scratchpad/shoot.py\")",
+      "Bash(rm -rf \"/c/Users/15-DY1~1/AppData/Local/Temp/claude/C--Users-15-dy1013la-OneDrive-Escritorio-nuevo-proyecti-de-programacion-2026-invitaciones-web-xv/348cbd97-94fb-4edf-9273-02ef3697e146/scratchpad/edgeprofile\"; python \"/c/Users/15-DY1~1/AppData/Local/Temp/claude/C--Users-15-dy1013la-OneDrive-Escritorio-nuevo-proyecti-de-programacion-2026-invitaciones-web-xv/348cbd97-94fb-4edf-9273-02ef3697e146/scratchpad/shoot.py\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8123/index.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:8123/imagenes/xv-04.jpg\")"
+    ]
+  }
+}
